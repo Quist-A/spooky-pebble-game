@@ -1,6 +1,6 @@
 # Spooky pebble game
 
-This repository belongs to the paper 'Optimizing Quantum Space using Spooky Pebble Games' (2023) by Arend-Jan Quist and Alfons Laarman. 
+This repository belongs to the papers 'Optimizing Quantum Space using Spooky Pebble Games' (2023) and 'Trade-offs between classical and quantum space using spooky pebbling' (2025) by Arend-Jan Quist and Alfons Laarman. 
 
 
 ## How to use and import z3 (Linux)?
